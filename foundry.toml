@@ -1,0 +1,16 @@
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+libs = []
+solc_version = "0.8.31"
+evm_version = "osaka"
+optimizer = true
+optimizer_runs = 42069
+via_ir = true
+block_gas_limit = 4000000000
+allow_paths = ["../AtlasRouterHook"]
+remappings = ["forge-std/=../AtlasRouterHook/lib/forge-std/src/"]
+
+[rpc_endpoints]
+eth = "${ETH_RPC_URL}"

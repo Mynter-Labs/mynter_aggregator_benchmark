@@ -1,0 +1,3016 @@
+{
+  "version": 1,
+  "chainId": 1,
+  "pair": "native ETH / USDC",
+  "addresses": {
+    "hook": "0x52bf1A8075581C2E40854D3ECe7181e1Fb41258B",
+    "poolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+    "usdc": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+  },
+  "block": {
+    "number": "26720751",
+    "baseFee": "47445240",
+    "timestamp": "1798363451"
+  },
+  "referencePrice": "1598144258",
+  "providers": [
+    "mynter",
+    "kyber",
+    "uniswap",
+    "zeroX",
+    "oneInch"
+  ],
+  "rounds": 1,
+  "maxDrift": 3,
+  "gasPricesGwei": [
+    0.2,
+    1,
+    10
+  ],
+  "results": [
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-in-0",
+      "zeroForOne": true,
+      "exactIn": true,
+      "specifiedToken": "ETH",
+      "amount": "10000000000000000",
+      "human": "0.01",
+      "block": {
+        "number": "26720751",
+        "baseFee": "47445240",
+        "timestamp": "1798363451"
+      },
+      "referencePrice": "1598144258",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "10000000000000000",
+          "output": "16001331",
+          "gas": "406611",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720751",
+          "quoteGas": "348367",
+          "executionGas": "383527",
+          "target": "3168035581263130992791966",
+          "filled": "10000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "10000000000000000",
+          "output": "15964020",
+          "gas": "246904",
+          "gasPrice": "57449496",
+          "block": "26720751",
+          "latencyMs": 345,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "23983",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": "15884200",
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks."
+          ],
+          "providerId": "0xaf8d0106194c17e41cd312d7",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "oneInch": {
+          "status": "ok",
+          "input": "10000000000000000",
+          "output": "15940726",
+          "gas": "181000",
+          "gasPrice": null,
+          "block": null,
+          "latencyMs": 477,
+          "quoteType": "quote",
+          "fee": {
+            "amount": "30000000000000",
+            "token": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "percent": "0.30",
+            "alreadyDeducted": true
+          },
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Quote gas is an estimate; no /swap calldata requested."
+          ],
+          "providerId": null,
+          "gasScope": "routing gas estimate",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "10000000000000000",
+          "output": "15988691",
+          "gas": "122645",
+          "gasPrice": "77546815",
+          "block": "26720751",
+          "latencyMs": 537,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [],
+          "providerId": "9566636f4815bd58e06b849adaeb36dd",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "kyber": {
+          "status": "ok",
+          "input": "10000000000000000",
+          "output": "15996119",
+          "gas": "312599",
+          "gasPrice": "50399807",
+          "block": null,
+          "latencyMs": 409,
+          "quoteType": "encoded quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Route and build outputs differ; build output is used."
+          ],
+          "providerId": "8584d1c9hUZERJ40",
+          "gasScope": "RPC estimation requested; otherwise provider gas",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "zeroX": "-217924",
+          "oneInch": "-299954",
+          "uniswap": "-441179",
+          "kyber": "-145033"
+        },
+        "10": {
+          "zeroX": "-2515037",
+          "oneInch": "-3544984",
+          "uniswap": "-4525546",
+          "kyber": "-1497236"
+        },
+        "0.2": {
+          "zeroX": "-13736",
+          "oneInch": "-11507",
+          "uniswap": "-78124",
+          "kyber": "-24837"
+        }
+      },
+      "observedEndBlock": "26720751"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-in-1",
+      "zeroForOne": true,
+      "exactIn": true,
+      "specifiedToken": "ETH",
+      "amount": "100000000000000000",
+      "human": "0.1",
+      "block": {
+        "number": "26720751",
+        "baseFee": "47445240",
+        "timestamp": "1798363451"
+      },
+      "referencePrice": "1598144258",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "100000000000000000",
+          "output": "159878696",
+          "gas": "435259",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720751",
+          "quoteGas": "371419",
+          "executionGas": "412175",
+          "target": "3167847982710674752320180",
+          "filled": "100000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "100000000000000000",
+          "output": "159637634",
+          "gas": "589085",
+          "gasPrice": "57449496",
+          "block": "26720751",
+          "latencyMs": 151,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "239978",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": "158839445",
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks."
+          ],
+          "providerId": "0xeca9981a0c596462fa8cafa8",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "oneInch": {
+          "status": "ok",
+          "input": "100000000000000000",
+          "output": "159505206",
+          "gas": "308262",
+          "gasPrice": null,
+          "block": null,
+          "latencyMs": 364,
+          "quoteType": "quote",
+          "fee": {
+            "amount": "300000000000000",
+            "token": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "percent": "0.30",
+            "alreadyDeducted": true
+          },
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Quote gas is an estimate; no /swap calldata requested."
+          ],
+          "providerId": null,
+          "gasScope": "routing gas estimate",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "100000000000000000",
+          "output": "159877450",
+          "gas": "160495",
+          "gasPrice": "77546815",
+          "block": "26720751",
+          "latencyMs": 365,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [],
+          "providerId": "4ed625e753019a983d185e1b8e29ac01",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "kyber": {
+          "status": "ok",
+          "input": "100000000000000000",
+          "output": "159958643",
+          "gas": "330128",
+          "gasPrice": "47445240",
+          "block": null,
+          "latencyMs": 461,
+          "quoteType": "encoded quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Route and build outputs differ; build output is used."
+          ],
+          "providerId": "658de70fzSZHBr1S",
+          "gasScope": "RPC estimation requested; otherwise provider gas",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "zeroX": "486898",
+          "oneInch": "170531",
+          "uniswap": "-437866",
+          "kyber": "-247961"
+        },
+        "10": {
+          "zeroX": "2699424",
+          "oneInch": "-1656105",
+          "uniswap": "-4389879",
+          "kyber": "-1760092"
+        },
+        "0.2": {
+          "zeroX": "290229",
+          "oneInch": "332898",
+          "uniswap": "-86577",
+          "kyber": "-113550"
+        }
+      },
+      "observedEndBlock": "26720751"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-in-2",
+      "zeroForOne": true,
+      "exactIn": true,
+      "specifiedToken": "ETH",
+      "amount": "1000000000000000000",
+      "human": "1",
+      "block": {
+        "number": "26720751",
+        "baseFee": "47445240",
+        "timestamp": "1798363451"
+      },
+      "referencePrice": "1598144258",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "1000000000000000000",
+          "output": "1598071846",
+          "gas": "639619",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720751",
+          "quoteGas": "549921",
+          "executionGas": "616535",
+          "target": "3167226642846885780205848",
+          "filled": "1000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "1000000000000000000",
+          "output": "1597080780",
+          "gas": "768486",
+          "gasPrice": "59329142",
+          "block": "26720752",
+          "latencyMs": 568,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "2399222",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": "1589095376",
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks."
+          ],
+          "providerId": "0x0976a7f7acc13fa3c5bc804a",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "oneInch": {
+          "status": "ok",
+          "input": "1000000000000000000",
+          "output": "1594981400",
+          "gas": "466262",
+          "gasPrice": null,
+          "block": null,
+          "latencyMs": 608,
+          "quoteType": "quote",
+          "fee": {
+            "amount": "3000000000000000",
+            "token": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "percent": "0.30",
+            "alreadyDeducted": true
+          },
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Quote gas is an estimate; no /swap calldata requested."
+          ],
+          "providerId": null,
+          "gasScope": "routing gas estimate",
+          "comparable": true
+        },
+        "kyber": {
+          "status": "ok",
+          "input": "1000000000000000000",
+          "output": "1599993131",
+          "gas": "1007382",
+          "gasPrice": "47445240",
+          "block": null,
+          "latencyMs": 707,
+          "quoteType": "encoded quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Route and build outputs differ; build output is used."
+          ],
+          "providerId": "801f839aflJH0r-w",
+          "gasScope": "RPC estimation requested; otherwise provider gas",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "1000000000000000000",
+          "output": "1599330649",
+          "gas": "516960",
+          "gasPrice": "80114404",
+          "block": "26720752",
+          "latencyMs": 5588,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [],
+          "providerId": "beef195f2565f429c7426599499b2009",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "zeroX": "1197014",
+          "oneInch": "2813396",
+          "kyber": "-1333547",
+          "uniswap": "-1454830"
+        },
+        "10": {
+          "zeroX": "3050546",
+          "oneInch": "319951",
+          "kyber": "3956098",
+          "uniswap": "-3219071"
+        },
+        "0.2": {
+          "zeroX": "1032256",
+          "oneInch": "3035036",
+          "kyber": "-1803737",
+          "uniswap": "-1298008"
+        }
+      },
+      "observedEndBlock": "26720752"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-in-3",
+      "zeroForOne": true,
+      "exactIn": true,
+      "specifiedToken": "ETH",
+      "amount": "5000000000000000000",
+      "human": "5",
+      "block": {
+        "number": "26720752",
+        "baseFee": "50977330",
+        "timestamp": "1798363463"
+      },
+      "referencePrice": "1599257812",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "5000000000000000000",
+          "output": "7992546988",
+          "gas": "1029130",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720752",
+          "quoteGas": "549838",
+          "executionGas": "1006046",
+          "target": "3167654442113506015501544",
+          "filled": "5000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "5000000000000000000",
+          "output": "7983816285",
+          "gas": "1455231",
+          "gasPrice": "58600144",
+          "block": "26720753",
+          "latencyMs": 324,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "11993717",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": "7943897204",
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks."
+          ],
+          "providerId": "0x08d374fbbf1d69dd8ac127a1",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "5000000000000000000",
+          "output": "7993262031",
+          "gas": "415009",
+          "gasPrice": "79142407",
+          "block": "26720753",
+          "latencyMs": 365,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [],
+          "providerId": "26feac0dd8ff83b9a27e1433419b5501",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "oneInch": {
+          "status": "ok",
+          "input": "5000000000000000000",
+          "output": "7973173168",
+          "gas": "698662",
+          "gasPrice": null,
+          "block": null,
+          "latencyMs": 421,
+          "quoteType": "quote",
+          "fee": {
+            "amount": "15000000000000000",
+            "token": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "percent": "0.30",
+            "alreadyDeducted": true
+          },
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Quote gas is an estimate; no /swap calldata requested."
+          ],
+          "providerId": null,
+          "gasScope": "routing gas estimate",
+          "comparable": true
+        },
+        "kyber": {
+          "status": "ok",
+          "input": "5000000000000000000",
+          "output": "7998809813",
+          "gas": "2404203",
+          "gasPrice": "52689056",
+          "block": null,
+          "latencyMs": 454,
+          "quoteType": "encoded quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Route and build outputs differ; build output is used."
+          ],
+          "providerId": "aa31236caWlIiqk3",
+          "gasScope": "RPC estimation requested; otherwise provider gas",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "zeroX": "9412148",
+          "uniswap": "-1697181",
+          "oneInch": "18845316",
+          "kyber": "-4063729"
+        },
+        "10": {
+          "zeroX": "15545157",
+          "uniswap": "-10536421",
+          "oneInch": "14088785",
+          "kyber": "15728138"
+        },
+        "0.2": {
+          "zeroX": "8866992",
+          "uniswap": "-911470",
+          "oneInch": "19268120",
+          "kyber": "-5823005"
+        }
+      },
+      "observedEndBlock": "26720753"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-in-4",
+      "zeroForOne": true,
+      "exactIn": true,
+      "specifiedToken": "ETH",
+      "amount": "10000000000000000000",
+      "human": "10",
+      "block": {
+        "number": "26720753",
+        "baseFee": "52689056",
+        "timestamp": "1798363475"
+      },
+      "referencePrice": "1599257812",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "10000000000000000000",
+          "output": "15982495244",
+          "gas": "1089683",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720753",
+          "quoteGas": "611523",
+          "executionGas": "1066599",
+          "target": "3167258322558849450227901",
+          "filled": "10000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "10000000000000000000",
+          "output": "15965985180",
+          "gas": "2595704",
+          "gasPrice": "58422145",
+          "block": "26720754",
+          "latencyMs": 364,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "23990856",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": "15886155254",
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Taker balance issue; fork funds are simulated, not live."
+          ],
+          "providerId": "0xaaa61c6a8fd305dac48181c9",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "oneInch": {
+          "status": "ok",
+          "input": "10000000000000000000",
+          "output": "15946326130",
+          "gas": "1208062",
+          "gasPrice": null,
+          "block": null,
+          "latencyMs": 365,
+          "quoteType": "quote",
+          "fee": {
+            "amount": "30000000000000000",
+            "token": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "percent": "0.30",
+            "alreadyDeducted": true
+          },
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Quote gas is an estimate; no /swap calldata requested."
+          ],
+          "providerId": null,
+          "gasScope": "routing gas estimate",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "10000000000000000000",
+          "output": "15984646650",
+          "gas": "459517",
+          "gasPrice": "83158607",
+          "block": "26720754",
+          "latencyMs": 551,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [],
+          "providerId": "e1bab3a719c6f40b71a9d4452c3202fb",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "kyber": {
+          "status": "ok",
+          "input": "10000000000000000000",
+          "output": "15994806715",
+          "gas": "4724916",
+          "gasPrice": "52041058",
+          "block": null,
+          "latencyMs": 307,
+          "quoteType": "route (build simulation unavailable)",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Kyber build simulation failed: HTTP 422: estimate gas failed: EVM error: OutOfFunds ([\"estimate gas failed: EVM error: OutOfFunds\"]). Route gas/output used; no transaction was sent."
+          ],
+          "providerId": "91344f4csbFOm4Lb",
+          "gasScope": "route gas estimate (not onchain simulation)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "zeroX": "18918579",
+          "oneInch": "36358432",
+          "uniswap": "-3159204",
+          "kyber": "-6497797"
+        },
+        "10": {
+          "zeroX": "40595222",
+          "oneInch": "38062299",
+          "uniswap": "-12229385",
+          "kyber": "45825277"
+        },
+        "0.2": {
+          "zeroX": "16991767",
+          "oneInch": "36206978",
+          "uniswap": "-2352965",
+          "kyber": "-11148736"
+        }
+      },
+      "observedEndBlock": "26720754"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-in-5",
+      "zeroForOne": true,
+      "exactIn": true,
+      "specifiedToken": "ETH",
+      "amount": "100000000000000000000",
+      "human": "100",
+      "block": {
+        "number": "26720754",
+        "baseFee": "52041058",
+        "timestamp": "1798363487"
+      },
+      "referencePrice": "1599257812",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "100000000000000000000",
+          "output": "159651625603",
+          "gas": "1304420",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720754",
+          "quoteGas": "777248",
+          "executionGas": "1281336",
+          "target": "3162735248678141929459623",
+          "filled": "100000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "100000000000000000000",
+          "output": "159556861277",
+          "gas": "3767079",
+          "gasPrice": "57738808",
+          "block": "26720755",
+          "latencyMs": 360,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "239962672",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": "158759076970",
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Taker balance issue; fork funds are simulated, not live."
+          ],
+          "providerId": "0x6d403f8b0d52d5a48359a18c",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "100000000000000000000",
+          "output": "159641088745",
+          "gas": "894062",
+          "gasPrice": "89273560",
+          "block": "26720756",
+          "latencyMs": 608,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [],
+          "providerId": "92cd86419b1a2d20637d694b2e2c1ecb",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "oneInch": {
+          "status": "ok",
+          "input": "100000000000000000000",
+          "output": "159499812856",
+          "gas": "3039962",
+          "gasPrice": null,
+          "block": null,
+          "latencyMs": 852,
+          "quoteType": "quote",
+          "fee": {
+            "amount": "300000000000000000",
+            "token": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "percent": "0.30",
+            "alreadyDeducted": true
+          },
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Quote gas is an estimate; no /swap calldata requested."
+          ],
+          "providerId": null,
+          "gasScope": "routing gas estimate",
+          "comparable": true
+        },
+        "kyber": {
+          "status": "ok",
+          "input": "100000000000000000000",
+          "output": "159950977388",
+          "gas": "7208937",
+          "gasPrice": "51841907",
+          "block": null,
+          "latencyMs": 240,
+          "quoteType": "route (build simulation unavailable)",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Kyber build simulation failed: HTTP 422: estimate gas failed: EVM error: OutOfFunds ([\"estimate gas failed: EVM error: OutOfFunds\"]). Route gas/output used; no transaction was sent."
+          ],
+          "providerId": "34e0d48dmEtPjbLE",
+          "gasScope": "route gas estimate (not onchain simulation)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "zeroX": "98702753",
+          "uniswap": "9880590",
+          "oneInch": "154588326",
+          "kyber": "-289908940"
+        },
+        "10": {
+          "zeroX": "134148593",
+          "uniswap": "3974176",
+          "oneInch": "179568538",
+          "kyber": "-204923335"
+        },
+        "0.2": {
+          "zeroX": "95552012",
+          "uniswap": "10405605",
+          "oneInch": "152367863",
+          "kyber": "-297463216"
+        }
+      },
+      "observedEndBlock": "26720756"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-out-0",
+      "zeroForOne": true,
+      "exactIn": false,
+      "specifiedToken": "USDC",
+      "amount": "10000000",
+      "human": "10",
+      "block": {
+        "number": "26720756",
+        "baseFee": "51234496",
+        "timestamp": "1798363511"
+      },
+      "referencePrice": "1599257812",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "6252765513053019",
+          "output": "10000000",
+          "gas": "335700",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720756",
+          "quoteGas": "366644",
+          "executionGas": "312940",
+          "target": "3168476136417356215982283",
+          "filled": "10000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "kyber": {
+          "status": "unsupported",
+          "message": "Kyber v1 GET only supports exact input (amountIn); no exact-output API is assumed."
+        },
+        "oneInch": {
+          "status": "unsupported",
+          "message": "1inch Classic v6.1 quote/swap only accepts input amount; exact output is not supported here."
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "6253165089317340",
+          "output": "10000000",
+          "gas": "145586",
+          "gasPrice": "75731788",
+          "block": "26720756",
+          "latencyMs": 276,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [],
+          "providerId": "88b196949463cddd5d31ec32f4069c0b",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "6258915285974490",
+          "output": "10000000",
+          "gas": "373758",
+          "gasPrice": "56088226",
+          "block": "26720756",
+          "latencyMs": 355,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "15023",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": null,
+          "maximum": "6302204565727883",
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "estimatedNetSellAmount used; maxSellAmount is a ceiling, not the expected input."
+          ],
+          "providerId": "0xfc3dcb3b4bb7bfb6e0b3ec54",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-303402",
+          "zeroX": "70700"
+        },
+        "10": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-3039774",
+          "zeroX": "618481"
+        },
+        "0.2": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-60170",
+          "zeroX": "22008"
+        }
+      },
+      "observedEndBlock": "26720756"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-out-1",
+      "zeroForOne": true,
+      "exactIn": false,
+      "specifiedToken": "USDC",
+      "amount": "100000000",
+      "human": "100",
+      "block": {
+        "number": "26720756",
+        "baseFee": "51234496",
+        "timestamp": "1798363511"
+      },
+      "referencePrice": "1599257812",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "62541600206526057",
+          "output": "100000000",
+          "gas": "402803",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720756",
+          "quoteGas": "436106",
+          "executionGas": "380043",
+          "target": "3168270472553854728530422",
+          "filled": "100000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "kyber": {
+          "status": "unsupported",
+          "message": "Kyber v1 GET only supports exact input (amountIn); no exact-output API is assumed."
+        },
+        "oneInch": {
+          "status": "unsupported",
+          "message": "1inch Classic v6.1 quote/swap only accepts input amount; exact output is not supported here."
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "62620495382311767",
+          "output": "100000000",
+          "gas": "861213",
+          "gasPrice": "56088226",
+          "block": "26720756",
+          "latencyMs": 261,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "150227",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": null,
+          "maximum": "63038225105529651",
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "estimatedNetSellAmount used; maxSellAmount is a ceiling, not the expected input."
+          ],
+          "providerId": "0x89a2e56db2aedb5dad8785f7",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "62533966773286659",
+          "output": "100000000",
+          "gas": "154274",
+          "gasPrice": "75731788",
+          "block": "26720756",
+          "latencyMs": 262,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [],
+          "providerId": "f5c2566ff4214842829073909633e2d4",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "kyber": null,
+          "oneInch": null,
+          "zeroX": "859290",
+          "uniswap": "-409670"
+        },
+        "10": {
+          "kyber": null,
+          "oneInch": null,
+          "zeroX": "7457332",
+          "uniswap": "-3986828"
+        },
+        "0.2": {
+          "kyber": null,
+          "oneInch": null,
+          "zeroX": "272797",
+          "uniswap": "-91701"
+        }
+      },
+      "observedEndBlock": "26720756"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-out-2",
+      "zeroForOne": true,
+      "exactIn": false,
+      "specifiedToken": "USDC",
+      "amount": "1000000000",
+      "human": "1000",
+      "block": {
+        "number": "26720756",
+        "baseFee": "51234496",
+        "timestamp": "1798363511"
+      },
+      "referencePrice": "1599257812",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "625515661639299079",
+          "output": "1000000000",
+          "gas": "615293",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720756",
+          "quoteGas": "485346",
+          "executionGas": "592533",
+          "target": "3167985331070855745297243",
+          "filled": "1000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "kyber": {
+          "status": "unsupported",
+          "message": "Kyber v1 GET only supports exact input (amountIn); no exact-output API is assumed."
+        },
+        "oneInch": {
+          "status": "unsupported",
+          "message": "1inch Classic v6.1 quote/swap only accepts input amount; exact output is not supported here."
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "625436354386957010",
+          "output": "1000000000",
+          "gas": "341125",
+          "gasPrice": "75731788",
+          "block": "26720756",
+          "latencyMs": 211,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [],
+          "providerId": "312a8ca8b2228d36a6ed2e9d63e29a17",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "626216520103598867",
+          "output": "1000000000",
+          "gas": "1440028",
+          "gasPrice": "56088226",
+          "block": "26720756",
+          "latencyMs": 220,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "1502269",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": null,
+          "maximum": "630548517518865259",
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "estimatedNetSellAmount used; maxSellAmount is a ceiling, not the expected input."
+          ],
+          "providerId": "0x788da8b8b02b03ff8e7a5c1e",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-565299",
+          "zeroX": "2439817"
+        },
+        "10": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-4511486",
+          "zeroX": "14310492"
+        },
+        "0.2": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-214526",
+          "zeroX": "1384646"
+        }
+      },
+      "observedEndBlock": "26720756"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-out-3",
+      "zeroForOne": true,
+      "exactIn": false,
+      "specifiedToken": "USDC",
+      "amount": "10000000000",
+      "human": "10000",
+      "block": {
+        "number": "26720756",
+        "baseFee": "51234496",
+        "timestamp": "1798363511"
+      },
+      "referencePrice": "1599257812",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "6256388001363978075",
+          "output": "10000000000",
+          "gas": "641949",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720756",
+          "quoteGas": "512257",
+          "executionGas": "619177",
+          "target": "3167533919718804424080109",
+          "filled": "10000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "kyber": {
+          "status": "unsupported",
+          "message": "Kyber v1 GET only supports exact input (amountIn); no exact-output API is assumed."
+        },
+        "oneInch": {
+          "status": "unsupported",
+          "message": "1inch Classic v6.1 quote/swap only accepts input amount; exact output is not supported here."
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "6255894616874831586",
+          "output": "10000000000",
+          "gas": "419765",
+          "gasPrice": "75731788",
+          "block": "26720756",
+          "latencyMs": 241,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [],
+          "providerId": "076697af31470b529d249c77ea05fd39",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "6263124899926256873",
+          "output": "10000000000",
+          "gas": "3353041",
+          "gasPrice": "56088226",
+          "block": "26720756",
+          "latencyMs": 262,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "15022699",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": null,
+          "maximum": "6309020479638323049",
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Taker balance issue; fork funds are simulated, not live.",
+            "estimatedNetSellAmount used; maxSellAmount is a ceiling, not the expected input."
+          ],
+          "providerId": "0x4ac41a3d75f63847a5dcd9d0",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-1144378",
+          "zeroX": "15109773"
+        },
+        "10": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-4342344",
+          "zeroX": "54131388"
+        },
+        "0.2": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-860115",
+          "zeroX": "11641184"
+        }
+      },
+      "observedEndBlock": "26720756"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-out-4",
+      "zeroForOne": true,
+      "exactIn": false,
+      "specifiedToken": "USDC",
+      "amount": "100000000000",
+      "human": "100000",
+      "block": {
+        "number": "26720756",
+        "baseFee": "51234496",
+        "timestamp": "1798363511"
+      },
+      "referencePrice": "1599257812",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "62611120682899774277",
+          "output": "100000000000",
+          "gas": "1208701",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720756",
+          "quoteGas": "605358",
+          "executionGas": "1185929",
+          "target": "3164338631040196668951928",
+          "filled": "100000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "kyber": {
+          "status": "unsupported",
+          "message": "Kyber v1 GET only supports exact input (amountIn); no exact-output API is assumed."
+        },
+        "oneInch": {
+          "status": "unsupported",
+          "message": "1inch Classic v6.1 quote/swap only accepts input amount; exact output is not supported here."
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "62614094368896920132",
+          "output": "100000000000",
+          "gas": "572203",
+          "gasPrice": "83232487",
+          "block": "26720757",
+          "latencyMs": 428,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [],
+          "providerId": "8fb54d862ef55cf6299863dbb1f391ef",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "62659614507519724494",
+          "output": "100000000000",
+          "gas": "6296885",
+          "gasPrice": "53356975",
+          "block": "26720757",
+          "latencyMs": 484,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "150227086",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": null,
+          "maximum": "63144611615660410251",
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Taker balance issue; fork funds are simulated, not live.",
+            "estimatedNetSellAmount used; maxSellAmount is a ceiling, not the expected input."
+          ],
+          "providerId": "0xea0470c71c7836c1d2e092b3",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "3737766",
+          "zeroX": "85691446"
+        },
+        "10": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-5423554",
+          "zeroX": "158927308"
+        },
+        "0.2": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "4552106",
+          "zeroX": "79181592"
+        }
+      },
+      "observedEndBlock": "26720757"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-out-5",
+      "zeroForOne": true,
+      "exactIn": false,
+      "specifiedToken": "USDC",
+      "amount": "1000000000000",
+      "human": "1000000",
+      "block": {
+        "number": "26720757",
+        "baseFee": "49767312",
+        "timestamp": "1798363523"
+      },
+      "referencePrice": "1599257812",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "628843076650732939588",
+          "output": "1000000000000",
+          "gas": "1810738",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720757",
+          "quoteGas": "689820",
+          "executionGas": "1787966",
+          "target": "3155112094435947854947848",
+          "filled": "1000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "kyber": {
+          "status": "unsupported",
+          "message": "Kyber v1 GET only supports exact input (amountIn); no exact-output API is assumed."
+        },
+        "oneInch": {
+          "status": "unsupported",
+          "message": "1inch Classic v6.1 quote/swap only accepts input amount; exact output is not supported here."
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "628573294665250445321",
+          "output": "1000000000000",
+          "gas": "9243800",
+          "gasPrice": "52176261",
+          "block": "26720758",
+          "latencyMs": 563,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "1502276802",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": null,
+          "maximum": "635083200679433280169",
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Taker balance issue; fork funds are simulated, not live.",
+            "estimatedNetSellAmount used; maxSellAmount is a ceiling, not the expected input."
+          ],
+          "providerId": "0x58309d4f03beeb25a2a8662b",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "628805630207765880549",
+          "output": "1000000000000",
+          "gas": "1243337",
+          "gasPrice": "76155880",
+          "block": "26720758",
+          "latencyMs": 3158,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [],
+          "providerId": "506140dd776a6d9c51b830cdecaa3dd1",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "kyber": null,
+          "oneInch": null,
+          "zeroX": "-419563565",
+          "uniswap": "-60793936"
+        },
+        "10": {
+          "kyber": null,
+          "oneInch": null,
+          "zeroX": "-312577123",
+          "uniswap": "-68960720"
+        },
+        "0.2": {
+          "kyber": null,
+          "oneInch": null,
+          "zeroX": "-429073472",
+          "uniswap": "-60068000"
+        }
+      },
+      "observedEndBlock": "26720759"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-in-0",
+      "zeroForOne": false,
+      "exactIn": true,
+      "specifiedToken": "USDC",
+      "amount": "10000000",
+      "human": "10",
+      "block": {
+        "number": "26720759",
+        "baseFee": "46157591",
+        "timestamp": "1798363547"
+      },
+      "referencePrice": "1599829505",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "10000000",
+          "output": "6246748716625565",
+          "gas": "348108",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720759",
+          "quoteGas": "372398",
+          "executionGas": "325012",
+          "target": "3168667207683902642841030",
+          "filled": "10000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "10000000",
+          "output": "6242611160366624",
+          "gas": "228731",
+          "gasPrice": "52176261",
+          "block": "26720759",
+          "latencyMs": 326,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "15000",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": "6211398104564791",
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Allowance may be required"
+          ],
+          "providerId": "0x832904c6dc85c9dbfb9d8b32",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "oneInch": {
+          "status": "ok",
+          "input": "10000000",
+          "output": "6229910088237367",
+          "gas": "208462",
+          "gasPrice": null,
+          "block": null,
+          "latencyMs": 332,
+          "quoteType": "quote",
+          "fee": {
+            "amount": "30000",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "percent": "0.30",
+            "alreadyDeducted": true
+          },
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Quote gas is an estimate; no /swap calldata requested."
+          ],
+          "providerId": null,
+          "gasScope": "routing gas estimate",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "10000000",
+          "output": "6249360832397469",
+          "gas": "210557",
+          "gasPrice": "78398007",
+          "block": "26720759",
+          "latencyMs": 642,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Permit2 signature may be required; not broadcast."
+          ],
+          "providerId": "b507b2e05c7deca58cb4a5e767a64b19",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "kyber": {
+          "status": "ok",
+          "input": "10000000",
+          "output": "6251985799032870",
+          "gas": "616376",
+          "gasPrice": "47207114",
+          "block": null,
+          "latencyMs": 623,
+          "quoteType": "route (build simulation unavailable)",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Kyber build simulation failed: HTTP 422: estimate gas failed: execution reverted: TransferHelper: TRANSFER_FROM_FAILED ([\"estimate gas failed: execution reverted: TransferHelper: TRANSFER_FROM_FAILED\"]). Route gas/output used; no transaction was sent."
+          ],
+          "providerId": "6fadae4cvZlOEaUk",
+          "gasScope": "route gas estimate (not onchain simulation)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "zeroX": "-184364",
+          "oneInch": "-196471",
+          "uniswap": "-224237",
+          "kyber": "420804"
+        },
+        "10": {
+          "zeroX": "-1903209",
+          "oneInch": "-2207159",
+          "uniswap": "-2204760",
+          "kyber": "4283452"
+        },
+        "0.2": {
+          "zeroX": "-31577",
+          "oneInch": "-17743",
+          "uniswap": "-48190",
+          "kyber": "77458"
+        }
+      },
+      "observedEndBlock": "26720759"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-in-1",
+      "zeroForOne": false,
+      "exactIn": true,
+      "specifiedToken": "USDC",
+      "amount": "100000000",
+      "human": "100",
+      "block": {
+        "number": "26720759",
+        "baseFee": "46157591",
+        "timestamp": "1798363547"
+      },
+      "referencePrice": "1599829505",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "100000000",
+          "output": "62465918353135212",
+          "gas": "356754",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720759",
+          "quoteGas": "397376",
+          "executionGas": "333670",
+          "target": "3168746847691045995801137",
+          "filled": "100000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "100000000",
+          "output": "62409043595565844",
+          "gas": "399334",
+          "gasPrice": "53857856",
+          "block": "26720759",
+          "latencyMs": 149,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "150000",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": "62096998377588015",
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Allowance may be required"
+          ],
+          "providerId": "0x1b1caa708b19292367d00b94",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "100000000",
+          "output": "62477054176378479",
+          "gas": "284819",
+          "gasPrice": "78398007",
+          "block": "26720759",
+          "latencyMs": 404,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Permit2 signature may be required; not broadcast."
+          ],
+          "providerId": "02d6fa0a4863406e9e5ab946cd2c76b6",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "oneInch": {
+          "status": "ok",
+          "input": "100000000",
+          "output": "62315306463778068",
+          "gas": "389462",
+          "gasPrice": null,
+          "block": null,
+          "latencyMs": 405,
+          "quoteType": "quote",
+          "fee": {
+            "amount": "300000",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "percent": "0.30",
+            "alreadyDeducted": true
+          },
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Quote gas is an estimate; no /swap calldata requested."
+          ],
+          "providerId": null,
+          "gasScope": "routing gas estimate",
+          "comparable": true
+        },
+        "kyber": {
+          "status": "ok",
+          "input": "100000000",
+          "output": "62502780680680537",
+          "gas": "748427",
+          "gasPrice": "46157591",
+          "block": null,
+          "latencyMs": 404,
+          "quoteType": "route (build simulation unavailable)",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Kyber build simulation failed: HTTP 422: estimate gas failed: execution reverted: TransferHelper: TRANSFER_FROM_FAILED ([\"estimate gas failed: execution reverted: TransferHelper: TRANSFER_FROM_FAILED\"]). Route gas/output used; no transaction was sent."
+          ],
+          "providerId": "6893764ftxRBh5U-",
+          "gasScope": "route gas estimate (not onchain simulation)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "zeroX": "159111",
+          "uniswap": "-132899",
+          "oneInch": "293281",
+          "kyber": "567637"
+        },
+        "10": {
+          "zeroX": "772198",
+          "uniswap": "-1168652",
+          "oneInch": "764226",
+          "kyber": "6207127"
+        },
+        "0.2": {
+          "zeroX": "104614",
+          "uniswap": "-40832",
+          "oneInch": "251419",
+          "kyber": "66349"
+        }
+      },
+      "observedEndBlock": "26720759"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-in-2",
+      "zeroForOne": false,
+      "exactIn": true,
+      "specifiedToken": "USDC",
+      "amount": "1000000000",
+      "human": "1000",
+      "block": {
+        "number": "26720759",
+        "baseFee": "46157591",
+        "timestamp": "1798363547"
+      },
+      "referencePrice": "1599829505",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "1000000000",
+          "output": "624502345547644818",
+          "gas": "356757",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720759",
+          "quoteGas": "434996",
+          "executionGas": "333673",
+          "target": "3169004411280506976820443",
+          "filled": "1000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "1000000000",
+          "output": "623874233144868036",
+          "gas": "3314462",
+          "gasPrice": "53857856",
+          "block": "26720759",
+          "latencyMs": 204,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "1500000",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": "620754861979143695",
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Allowance may be required"
+          ],
+          "providerId": "0x0c4063ebc43f78d7ef6daf0a",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "oneInch": {
+          "status": "ok",
+          "input": "1000000000",
+          "output": "623074729111620352",
+          "gas": "1099183",
+          "gasPrice": null,
+          "block": null,
+          "latencyMs": 305,
+          "quoteType": "quote",
+          "fee": {
+            "amount": "3000000",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "percent": "0.30",
+            "alreadyDeducted": true
+          },
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Quote gas is an estimate; no /swap calldata requested."
+          ],
+          "providerId": null,
+          "gasScope": "routing gas estimate",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "1000000000",
+          "output": "624721516936141215",
+          "gas": "468654",
+          "gasPrice": "78398007",
+          "block": "26720759",
+          "latencyMs": 306,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Permit2 signature may be required; not broadcast."
+          ],
+          "providerId": "451277833a8066596ce285995ecde146",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "kyber": {
+          "status": "ok",
+          "input": "1000000000",
+          "output": "624824184048934701",
+          "gas": "3357963",
+          "gasPrice": "46157591",
+          "block": null,
+          "latencyMs": 110,
+          "quoteType": "route (build simulation unavailable)",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Kyber build simulation failed: HTTP 422: estimate gas failed: execution reverted: TransferHelper: TRANSFER_FROM_FAILED ([\"estimate gas failed: execution reverted: TransferHelper: TRANSFER_FROM_FAILED\"]). Route gas/output used; no transaction was sent."
+          ],
+          "providerId": "e6ec9997xGVNmpFL",
+          "gasScope": "route gas estimate (not onchain simulation)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "zeroX": "5736697",
+          "oneInch": "3471698",
+          "uniswap": "-171621",
+          "kyber": "4286531"
+        },
+        "10": {
+          "zeroX": "48323111",
+          "oneInch": "14161493",
+          "uniswap": "1439524",
+          "kyber": "47499292"
+        },
+        "0.2": {
+          "zeroX": "1951237",
+          "oneInch": "2521494",
+          "uniswap": "-314834",
+          "kyber": "445396"
+        }
+      },
+      "observedEndBlock": "26720759"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-in-3",
+      "zeroForOne": false,
+      "exactIn": true,
+      "specifiedToken": "USDC",
+      "amount": "10000000000",
+      "human": "10000",
+      "block": {
+        "number": "26720759",
+        "baseFee": "46157591",
+        "timestamp": "1798363547"
+      },
+      "referencePrice": "1599829505",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "10000000000",
+          "output": "6245134282934738172",
+          "gas": "424216",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720759",
+          "quoteGas": "480076",
+          "executionGas": "401132",
+          "target": "3169115967099694889494121",
+          "filled": "10000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "10000000000",
+          "output": "6237563469792715187",
+          "gas": "2521438",
+          "gasPrice": "53857856",
+          "block": "26720759",
+          "latencyMs": 180,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "15000000",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": "6206375652443751611",
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Allowance may be required",
+            "Taker balance issue; fork funds are simulated, not live."
+          ],
+          "providerId": "0xba9f02e2b0acc3091e8a5361",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "10000000000",
+          "output": "6246378430142310215",
+          "gas": "527128",
+          "gasPrice": "78398007",
+          "block": "26720759",
+          "latencyMs": 281,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Permit2 signature may be required; not broadcast."
+          ],
+          "providerId": "3eb0033f61680579d1d946fecafb8854",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "oneInch": {
+          "status": "ok",
+          "input": "10000000000",
+          "output": "6228157037524557392",
+          "gas": "2455756",
+          "gasPrice": null,
+          "block": null,
+          "latencyMs": 353,
+          "quoteType": "quote",
+          "fee": {
+            "amount": "30000000",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "percent": "0.30",
+            "alreadyDeducted": true
+          },
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Quote gas is an estimate; no /swap calldata requested."
+          ],
+          "providerId": null,
+          "gasScope": "routing gas estimate",
+          "comparable": true
+        },
+        "kyber": {
+          "status": "ok",
+          "input": "10000000000",
+          "output": "6247030944610815437",
+          "gas": "3888467",
+          "gasPrice": "46157591",
+          "block": null,
+          "latencyMs": 103,
+          "quoteType": "route (build simulation unavailable)",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Kyber build simulation failed: HTTP 422: estimate gas failed: execution reverted: TransferHelper: TRANSFER_FROM_FAILED ([\"estimate gas failed: execution reverted: TransferHelper: TRANSFER_FROM_FAILED\"]). Route gas/output used; no transaction was sent."
+          ],
+          "providerId": "c6a17a280cxCwouj",
+          "gasScope": "route gas estimate (not onchain simulation)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "zeroX": "15467207",
+          "uniswap": "-1825782",
+          "oneInch": "30410815",
+          "kyber": "2507876"
+        },
+        "10": {
+          "zeroX": "45663987",
+          "uniswap": "-344006",
+          "oneInch": "59661875",
+          "kyber": "52387775"
+        },
+        "0.2": {
+          "zeroX": "12783050",
+          "uniswap": "-1957495",
+          "oneInch": "27810722",
+          "kyber": "-1925893"
+        }
+      },
+      "observedEndBlock": "26720760"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-in-4",
+      "zeroForOne": false,
+      "exactIn": true,
+      "specifiedToken": "USDC",
+      "amount": "100000000000",
+      "human": "100000",
+      "block": {
+        "number": "26720760",
+        "baseFee": "47652342",
+        "timestamp": "1798363559"
+      },
+      "referencePrice": "1599829535",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "100000000000",
+          "output": "62422328831051339127",
+          "gas": "1268979",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720760",
+          "quoteGas": "697435",
+          "executionGas": "1245895",
+          "target": "3170434426747832303464747",
+          "filled": "100000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "100000000000",
+          "output": "62430171562018456375",
+          "gas": "532288",
+          "gasPrice": "87118063",
+          "block": "26720761",
+          "latencyMs": 424,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Permit2 signature may be required; not broadcast."
+          ],
+          "providerId": "9b4fc2b5154074b6a47bd239544e0fdc",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "100000000000",
+          "output": "62343291782451410869",
+          "gas": "6713463",
+          "gasPrice": "60202819",
+          "block": "26720761",
+          "latencyMs": 486,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "150000000",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": "62031575323539153814",
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Allowance may be required",
+            "Taker balance issue; fork funds are simulated, not live."
+          ],
+          "providerId": "0xa689bc30a468410f5f97e020",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "oneInch": {
+          "status": "ok",
+          "input": "100000000000",
+          "output": "62266885828696633225",
+          "gas": "2858362",
+          "gasPrice": null,
+          "block": null,
+          "latencyMs": 511,
+          "quoteType": "quote",
+          "fee": {
+            "amount": "300000000",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "percent": "0.30",
+            "alreadyDeducted": true
+          },
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Quote gas is an estimate; no /swap calldata requested."
+          ],
+          "providerId": null,
+          "gasScope": "routing gas estimate",
+          "comparable": true
+        },
+        "kyber": {
+          "status": "ok",
+          "input": "100000000000",
+          "output": "62448856132612246853",
+          "gas": "9190958",
+          "gasPrice": "47652342",
+          "block": null,
+          "latencyMs": 613,
+          "quoteType": "route (build simulation unavailable)",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Kyber build simulation failed: HTTP 422: estimate gas failed: execution reverted: TransferHelper: TRANSFER_FROM_FAILED ([\"estimate gas failed: execution reverted: TransferHelper: TRANSFER_FROM_FAILED\"]). Route gas/output used; no transaction was sent."
+          ],
+          "providerId": "98b5a2fbSUVHl5L6",
+          "gasScope": "route gas estimate (not onchain simulation)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "uniswap": "-13725613",
+          "zeroX": "135156051",
+          "oneInch": "251225047",
+          "kyber": "-29765344"
+        },
+        "10": {
+          "uniswap": "-24332833",
+          "zeroX": "213548268",
+          "oneInch": "274109725",
+          "kyber": "84299000"
+        },
+        "0.2": {
+          "uniswap": "-12782749",
+          "zeroX": "128187854",
+          "oneInch": "249190854",
+          "kyber": "-39904397"
+        }
+      },
+      "observedEndBlock": "26720761"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-in-5",
+      "zeroForOne": false,
+      "exactIn": true,
+      "specifiedToken": "USDC",
+      "amount": "1000000000000",
+      "human": "1000000",
+      "block": {
+        "number": "26720761",
+        "baseFee": "53424728",
+        "timestamp": "1798363571"
+      },
+      "referencePrice": "1600094600",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "1000000000000",
+          "output": "622835383018353323215",
+          "gas": "1971302",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720761",
+          "quoteGas": "830837",
+          "executionGas": "1948218",
+          "target": "3178241893572370258744872",
+          "filled": "1000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "1000000000000",
+          "output": "622567363283839670346",
+          "gas": "10334464",
+          "gasPrice": "61471771",
+          "block": "26720762",
+          "latencyMs": 467,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "1500000000",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": "619454526467420471994",
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Allowance may be required",
+            "Taker balance issue; fork funds are simulated, not live."
+          ],
+          "providerId": "0x636e8604c3a89eee8852e1cd",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "oneInch": {
+          "status": "ok",
+          "input": "1000000000000",
+          "output": "622791896689536018016",
+          "gas": "5368662",
+          "gasPrice": null,
+          "block": null,
+          "latencyMs": 1095,
+          "quoteType": "quote",
+          "fee": {
+            "amount": "3000000000",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "percent": "0.30",
+            "alreadyDeducted": true
+          },
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Quote gas is an estimate; no /swap calldata requested."
+          ],
+          "providerId": null,
+          "gasScope": "routing gas estimate",
+          "comparable": true
+        },
+        "kyber": {
+          "status": "ok",
+          "input": "1000000000000",
+          "output": "624294076114061230255",
+          "gas": "7705336",
+          "gasPrice": "53424728",
+          "block": null,
+          "latencyMs": 2222,
+          "quoteType": "route (build simulation unavailable)",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Kyber build simulation failed: HTTP 422: estimate gas failed: execution reverted: TransferHelper: TRANSFER_FROM_FAILED ([\"estimate gas failed: execution reverted: TransferHelper: TRANSFER_FROM_FAILED\"]). Route gas/output used; no transaction was sent."
+          ],
+          "providerId": "00ef9986qNlPWZKf",
+          "gasScope": "route gas estimate (not onchain simulation)",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "1000000000000",
+          "output": "623033298531309434379",
+          "gas": "1120914",
+          "gasPrice": "86657753",
+          "block": "26720762",
+          "latencyMs": 2812,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Permit2 signature may be required; not broadcast."
+          ],
+          "providerId": "d6faa28993cd6052823f5776c901ba7c",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "zeroX": "442238781",
+          "oneInch": "75018338",
+          "kyber": "-2324871949",
+          "uniswap": "-318044245"
+        },
+        "10": {
+          "zeroX": "562675434",
+          "oneInch": "123943214",
+          "kyber": "-2242296977",
+          "uniswap": "-330290556"
+        },
+        "0.2": {
+          "zeroX": "431533301",
+          "oneInch": "70669460",
+          "kyber": "-2332211946",
+          "uniswap": "-316955684"
+        }
+      },
+      "observedEndBlock": "26720763"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-out-0",
+      "zeroForOne": false,
+      "exactIn": false,
+      "specifiedToken": "ETH",
+      "amount": "10000000000000000",
+      "human": "0.01",
+      "block": {
+        "number": "26720763",
+        "baseFee": "54595013",
+        "timestamp": "1798363595"
+      },
+      "referencePrice": "1600448230",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "16011431",
+          "output": "10000000000000000",
+          "gas": "425913",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720763",
+          "quoteGas": "412321",
+          "executionGas": "403141",
+          "target": "3169277897539358819003133",
+          "filled": "10000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "kyber": {
+          "status": "unsupported",
+          "message": "Kyber v1 GET only supports exact input (amountIn); no exact-output API is assumed."
+        },
+        "oneInch": {
+          "status": "unsupported",
+          "message": "1inch Classic v6.1 quote/swap only accepts input amount; exact output is not supported here."
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "16005585",
+          "output": "10000000000000000",
+          "gas": "196785",
+          "gasPrice": "85106350",
+          "block": "26720763",
+          "latencyMs": 345,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Permit2 signature may be required; not broadcast."
+          ],
+          "providerId": "0512813756946173594b4be770886210",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "16029776",
+          "output": "10000000000000000",
+          "gas": "353036",
+          "gasPrice": "59875290",
+          "block": "26720763",
+          "latencyMs": 359,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "24200",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": null,
+          "maximum": "16133499",
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Allowance may be required",
+            "estimatedNetSellAmount used; maxSellAmount is a ceiling, not the expected input."
+          ],
+          "providerId": "0xf937721462b23185eccee2cc",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-372553",
+          "zeroX": "-98291"
+        },
+        "10": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-3672921",
+          "zeroX": "-1148014"
+        },
+        "0.2": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-79188",
+          "zeroX": "-4982"
+        }
+      },
+      "observedEndBlock": "26720763"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-out-1",
+      "zeroForOne": false,
+      "exactIn": false,
+      "specifiedToken": "ETH",
+      "amount": "100000000000000000",
+      "human": "0.1",
+      "block": {
+        "number": "26720763",
+        "baseFee": "54595013",
+        "timestamp": "1798363595"
+      },
+      "referencePrice": "1600448230",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "160142396",
+          "output": "100000000000000000",
+          "gas": "425938",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720763",
+          "quoteGas": "416655",
+          "executionGas": "403154",
+          "target": "3169279690845370302124473",
+          "filled": "100000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "kyber": {
+          "status": "unsupported",
+          "message": "Kyber v1 GET only supports exact input (amountIn); no exact-output API is assumed."
+        },
+        "oneInch": {
+          "status": "unsupported",
+          "message": "1inch Classic v6.1 quote/swap only accepts input amount; exact output is not supported here."
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "160307364",
+          "output": "100000000000000000",
+          "gas": "573036",
+          "gasPrice": "59875290",
+          "block": "26720763",
+          "latencyMs": 298,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "242075",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": null,
+          "maximum": "161383402",
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Allowance may be required",
+            "estimatedNetSellAmount used; maxSellAmount is a ceiling, not the expected input."
+          ],
+          "providerId": "0xe21bce8ee72ca2245aa31847",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "160065316",
+          "output": "100000000000000000",
+          "gas": "205477",
+          "gasPrice": "85106350",
+          "block": "26720763",
+          "latencyMs": 299,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Permit2 signature may be required; not broadcast."
+          ],
+          "providerId": "3de039ea8587410e7eb4a961fd54df8e",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "kyber": null,
+          "oneInch": null,
+          "zeroX": "400391",
+          "uniswap": "-429916"
+        },
+        "10": {
+          "kyber": null,
+          "oneInch": null,
+          "zeroX": "2519195",
+          "uniswap": "-3605444"
+        },
+        "0.2": {
+          "kyber": null,
+          "oneInch": null,
+          "zeroX": "212052",
+          "uniswap": "-147647"
+        }
+      },
+      "observedEndBlock": "26720763"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-out-2",
+      "zeroForOne": false,
+      "exactIn": false,
+      "specifiedToken": "ETH",
+      "amount": "1000000000000000000",
+      "human": "1",
+      "block": {
+        "number": "26720763",
+        "baseFee": "54595013",
+        "timestamp": "1798363595"
+      },
+      "referencePrice": "1600448230",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "1601461151",
+          "output": "1000000000000000000",
+          "gas": "425938",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720763",
+          "quoteGas": "420681",
+          "executionGas": "403154",
+          "target": "3169297624017090017883900",
+          "filled": "1000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "kyber": {
+          "status": "unsupported",
+          "message": "Kyber v1 GET only supports exact input (amountIn); no exact-output API is assumed."
+        },
+        "oneInch": {
+          "status": "unsupported",
+          "message": "1inch Classic v6.1 quote/swap only accepts input amount; exact output is not supported here."
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "1603515892",
+          "output": "1000000000000000000",
+          "gas": "2269146",
+          "gasPrice": "59875290",
+          "block": "26720763",
+          "latencyMs": 244,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "2422535",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": null,
+          "maximum": "1615023270",
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Allowance may be required",
+            "Taker balance issue; fork funds are simulated, not live.",
+            "estimatedNetSellAmount used; maxSellAmount is a ceiling, not the expected input."
+          ],
+          "providerId": "0x5002d8aa570a5db11399d8dd",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "1601118616",
+          "output": "1000000000000000000",
+          "gas": "515035",
+          "gasPrice": "85106350",
+          "block": "26720763",
+          "latencyMs": 281,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Permit2 signature may be required; not broadcast."
+          ],
+          "providerId": "601f30225e445b9a28dc67a5c6176841",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "kyber": null,
+          "oneInch": null,
+          "zeroX": "5004700",
+          "uniswap": "-199940"
+        },
+        "10": {
+          "kyber": null,
+          "oneInch": null,
+          "zeroX": "31554330",
+          "uniswap": "1083416"
+        },
+        "0.2": {
+          "kyber": null,
+          "oneInch": null,
+          "zeroX": "2644733",
+          "uniswap": "-314016"
+        }
+      },
+      "observedEndBlock": "26720763"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-out-3",
+      "zeroForOne": false,
+      "exactIn": false,
+      "specifiedToken": "ETH",
+      "amount": "5000000000000000000",
+      "human": "5",
+      "block": {
+        "number": "26720763",
+        "baseFee": "54595013",
+        "timestamp": "1798363595"
+      },
+      "referencePrice": "1600448230",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "8007522478",
+          "output": "5000000000000000000",
+          "gas": "434621",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720763",
+          "quoteGas": "433585",
+          "executionGas": "411837",
+          "target": "3169377329457937318849326",
+          "filled": "5000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "kyber": {
+          "status": "unsupported",
+          "message": "Kyber v1 GET only supports exact input (amountIn); no exact-output API is assumed."
+        },
+        "oneInch": {
+          "status": "unsupported",
+          "message": "1inch Classic v6.1 quote/swap only accepts input amount; exact output is not supported here."
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "8006966762",
+          "output": "5000000000000000000",
+          "gas": "443896",
+          "gasPrice": "85106350",
+          "block": "26720763",
+          "latencyMs": 252,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Permit2 signature may be required; not broadcast."
+          ],
+          "providerId": "4e329e6f10b6770915fae502b01e199c",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "8018660778",
+          "output": "5000000000000000000",
+          "gas": "2777807",
+          "gasPrice": "59875290",
+          "block": "26720763",
+          "latencyMs": 272,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "12116402",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": null,
+          "maximum": "8077601212",
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Allowance may be required",
+            "Taker balance issue; fork funds are simulated, not live.",
+            "estimatedNetSellAmount used; maxSellAmount is a ceiling, not the expected input."
+          ],
+          "providerId": "0x0250c49067e732d84f33db1c",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-540872",
+          "zeroX": "14888448"
+        },
+        "10": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-407275",
+          "zeroX": "48639778"
+        },
+        "0.2": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-552747",
+          "zeroX": "11888330"
+        }
+      },
+      "observedEndBlock": "26720763"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-out-4",
+      "zeroForOne": false,
+      "exactIn": false,
+      "specifiedToken": "ETH",
+      "amount": "10000000000000000000",
+      "human": "10",
+      "block": {
+        "number": "26720763",
+        "baseFee": "54595013",
+        "timestamp": "1798363595"
+      },
+      "referencePrice": "1600448230",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "16015558786",
+          "output": "10000000000000000000",
+          "gas": "434596",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720763",
+          "quoteGas": "438254",
+          "executionGas": "411812",
+          "target": "3169476966896925099027262",
+          "filled": "10000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "kyber": {
+          "status": "unsupported",
+          "message": "Kyber v1 GET only supports exact input (amountIn); no exact-output API is assumed."
+        },
+        "oneInch": {
+          "status": "unsupported",
+          "message": "1inch Classic v6.1 quote/swap only accepts input amount; exact output is not supported here."
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "16014096689",
+          "output": "10000000000000000000",
+          "gas": "443841",
+          "gasPrice": "85106350",
+          "block": "26720763",
+          "latencyMs": 385,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Permit2 signature may be required; not broadcast."
+          ],
+          "providerId": "7e1daf00678f5e353efb06876310acc0",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "16037932375",
+          "output": "10000000000000000000",
+          "gas": "4267613",
+          "gasPrice": "59875290",
+          "block": "26720763",
+          "latencyMs": 419,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "24236187",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": null,
+          "maximum": "16157457912",
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Allowance may be required",
+            "Taker balance issue; fork funds are simulated, not live.",
+            "estimatedNetSellAmount used; maxSellAmount is a ceiling, not the expected input."
+          ],
+          "providerId": "0x23d9e6558c5b9db64ef855e6",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-1447301",
+          "zeroX": "28508134"
+        },
+        "10": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-1314135",
+          "zeroX": "83719042"
+        },
+        "0.2": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-1459138",
+          "zeroX": "23600498"
+        }
+      },
+      "observedEndBlock": "26720763"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-out-5",
+      "zeroForOne": false,
+      "exactIn": false,
+      "specifiedToken": "ETH",
+      "amount": "100000000000000000000",
+      "human": "100",
+      "block": {
+        "number": "26720763",
+        "baseFee": "54595013",
+        "timestamp": "1798363595"
+      },
+      "referencePrice": "1600448230",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "160223450655",
+          "output": "100000000000000000000",
+          "gas": "1253549",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26720763",
+          "quoteGas": "601278",
+          "executionGas": "1230753",
+          "target": "3171007067848164328148122",
+          "filled": "100000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        },
+        "kyber": {
+          "status": "unsupported",
+          "message": "Kyber v1 GET only supports exact input (amountIn); no exact-output API is assumed."
+        },
+        "oneInch": {
+          "status": "unsupported",
+          "message": "1inch Classic v6.1 quote/swap only accepts input amount; exact output is not supported here."
+        },
+        "uniswap": {
+          "status": "ok",
+          "input": "160198148699",
+          "output": "100000000000000000000",
+          "gas": "534019",
+          "gasPrice": "83290391",
+          "block": "26720764",
+          "latencyMs": 528,
+          "quoteType": "CLASSIC quote",
+          "fee": null,
+          "minimum": null,
+          "maximum": null,
+          "warnings": [
+            "Permit2 signature may be required; not broadcast."
+          ],
+          "providerId": "630172af54e54ddbea8241a2e8b56237",
+          "gasScope": "routing gas-use estimate",
+          "comparable": true
+        },
+        "zeroX": {
+          "status": "ok",
+          "input": "160415484220",
+          "output": "100000000000000000000",
+          "gas": "5573453",
+          "gasPrice": "58473167",
+          "block": "26720764",
+          "latencyMs": 586,
+          "quoteType": "firm quote",
+          "fee": {
+            "amount": "242585447",
+            "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+            "type": "volume"
+          },
+          "minimum": null,
+          "maximum": "161723631343",
+          "warnings": [
+            "Reserved benchmark wallet replaced with a public placeholder; set BENCHMARK_WALLET to your EOA for balance/allowance checks.",
+            "Allowance may be required",
+            "Taker balance issue; fork funds are simulated, not live.",
+            "estimatedNetSellAmount used; maxSellAmount is a ceiling, not the expected input."
+          ],
+          "providerId": "0xacc54a76ec01e5680031b289",
+          "gasScope": "transaction gas limit (may exceed expected gas)",
+          "comparable": true
+        }
+      },
+      "comparisons": {
+        "1": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-26453527",
+          "zeroX": "198947347"
+        },
+        "10": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-36817661",
+          "zeroX": "261171392"
+        },
+        "0.2": {
+          "kyber": null,
+          "oneInch": null,
+          "uniswap": "-25532271",
+          "zeroX": "193416321"
+        }
+      },
+      "observedEndBlock": "26720764"
+    }
+  ]
+}

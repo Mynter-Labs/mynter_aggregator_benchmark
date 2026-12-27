@@ -1,0 +1,868 @@
+{
+  "version": 1,
+  "chainId": 1,
+  "pair": "native ETH / USDC",
+  "addresses": {
+    "hook": "0x52bf1A8075581C2E40854D3ECe7181e1Fb41258B",
+    "poolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+    "usdc": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+  },
+  "block": {
+    "number": "26685271",
+    "baseFee": "193212179",
+    "timestamp": "1797934475"
+  },
+  "referencePrice": "1466788870",
+  "providers": [
+    "mynter"
+  ],
+  "rounds": 1,
+  "maxDrift": 3,
+  "gasPricesGwei": [
+    0.2,
+    1,
+    10
+  ],
+  "results": [
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-in-0",
+      "zeroForOne": true,
+      "exactIn": true,
+      "specifiedToken": "ETH",
+      "amount": "10000000000000000",
+      "human": "0.01",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "10000000000000000",
+          "output": "14667189",
+          "gas": "340467",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "417937",
+          "executionGas": "317383",
+          "target": "3034408192464903139135174",
+          "filled": "10000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-in-1",
+      "zeroForOne": true,
+      "exactIn": true,
+      "specifiedToken": "ETH",
+      "amount": "100000000000000000",
+      "human": "0.1",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "100000000000000000",
+          "output": "146646521",
+          "gas": "373196",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "535162",
+          "executionGas": "350112",
+          "target": "3034102650905022503771437",
+          "filled": "100000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-in-2",
+      "zeroForOne": true,
+      "exactIn": true,
+      "specifiedToken": "ETH",
+      "amount": "1000000000000000000",
+      "human": "1",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "1000000000000000000",
+          "output": "1466243407",
+          "gas": "553810",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "547291",
+          "executionGas": "530726",
+          "target": "3033904181752866291756243",
+          "filled": "1000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-in-3",
+      "zeroForOne": true,
+      "exactIn": true,
+      "specifiedToken": "ETH",
+      "amount": "5000000000000000000",
+      "human": "5",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "5000000000000000000",
+          "output": "7329075069",
+          "gas": "578886",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "602791",
+          "executionGas": "555802",
+          "target": "3033087643396812637922324",
+          "filled": "5000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-in-4",
+      "zeroForOne": true,
+      "exactIn": true,
+      "specifiedToken": "ETH",
+      "amount": "10000000000000000000",
+      "human": "10",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "10000000000000000000",
+          "output": "14653357401",
+          "gas": "689212",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "652734",
+          "executionGas": "666128",
+          "target": "3032116731761007087603663",
+          "filled": "10000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-in-5",
+      "zeroForOne": true,
+      "exactIn": true,
+      "specifiedToken": "ETH",
+      "amount": "100000000000000000000",
+      "human": "100",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "100000000000000000000",
+          "output": "146215137030",
+          "gas": "1162612",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "910778",
+          "executionGas": "1139528",
+          "target": "3027000744784187883444431",
+          "filled": "100000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-out-0",
+      "zeroForOne": true,
+      "exactIn": false,
+      "specifiedToken": "USDC",
+      "amount": "10000000",
+      "human": "10",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "6817756701548126",
+          "output": "10000000",
+          "gas": "335173",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "373500",
+          "executionGas": "312413",
+          "target": "3034430307686680820926123",
+          "filled": "10000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-out-1",
+      "zeroForOne": true,
+      "exactIn": false,
+      "specifiedToken": "USDC",
+      "amount": "100000000",
+      "human": "100",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "68187586943373932",
+          "output": "100000000",
+          "gas": "366712",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "446677",
+          "executionGas": "343952",
+          "target": "3034109668423575178732737",
+          "filled": "100000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-out-2",
+      "zeroForOne": true,
+      "exactIn": false,
+      "specifiedToken": "USDC",
+      "amount": "1000000000",
+      "human": "1000",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "681996938786920010",
+          "output": "1000000000",
+          "gas": "547318",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "460615",
+          "executionGas": "524558",
+          "target": "3033974330331095901864803",
+          "filled": "1000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-out-3",
+      "zeroForOne": true,
+      "exactIn": false,
+      "specifiedToken": "USDC",
+      "amount": "10000000000",
+      "human": "10000",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "6822964501227207503",
+          "output": "10000000000",
+          "gas": "924405",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "526698",
+          "executionGas": "901633",
+          "target": "3032733660530350428248591",
+          "filled": "10000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-out-4",
+      "zeroForOne": true,
+      "exactIn": false,
+      "specifiedToken": "USDC",
+      "amount": "100000000000",
+      "human": "100000",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "68331988494511352957",
+          "output": "100000000000",
+          "gas": "1085309",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "657311",
+          "executionGas": "1062537",
+          "target": "3027563081937068862491868",
+          "filled": "100000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "eth-usdc-exact-out-5",
+      "zeroForOne": true,
+      "exactIn": false,
+      "specifiedToken": "USDC",
+      "amount": "1000000000000",
+      "human": "1000000",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "686834113138524907903",
+          "output": "1000000000000",
+          "gas": "2302015",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "695934",
+          "executionGas": "2279243",
+          "target": "3017391071842404881106846",
+          "filled": "1000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-in-0",
+      "zeroForOne": false,
+      "exactIn": true,
+      "specifiedToken": "USDC",
+      "amount": "10000000",
+      "human": "10",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "10000000",
+          "output": "6814826489717581",
+          "gas": "438560",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "432164",
+          "executionGas": "415464",
+          "target": "3034333301358866344595252",
+          "filled": "10000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-in-1",
+      "zeroForOne": false,
+      "exactIn": true,
+      "specifiedToken": "USDC",
+      "amount": "100000000",
+      "human": "100",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "100000000",
+          "output": "68123490566863916",
+          "gas": "438539",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "427596",
+          "executionGas": "415455",
+          "target": "3034334660114299352451475",
+          "filled": "100000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-in-2",
+      "zeroForOne": false,
+      "exactIn": true,
+      "specifiedToken": "USDC",
+      "amount": "1000000000",
+      "human": "1000",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "1000000000",
+          "output": "681207113390502063",
+          "gas": "438541",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "463652",
+          "executionGas": "415457",
+          "target": "3034348225043544386582368",
+          "filled": "1000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-in-3",
+      "zeroForOne": false,
+      "exactIn": true,
+      "specifiedToken": "USDC",
+      "amount": "10000000000",
+      "human": "10000",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "10000000000",
+          "output": "6811741561834737739",
+          "gas": "447232",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "476841",
+          "executionGas": "424148",
+          "target": "3034483056337008223501257",
+          "filled": "10000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-in-4",
+      "zeroForOne": false,
+      "exactIn": true,
+      "specifiedToken": "USDC",
+      "amount": "100000000000",
+      "human": "100000",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "100000000000",
+          "output": "68089749719755972958",
+          "gas": "721039",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "627699",
+          "executionGas": "697955",
+          "target": "3035772779646653166216139",
+          "filled": "100000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-in-5",
+      "zeroForOne": false,
+      "exactIn": true,
+      "specifiedToken": "USDC",
+      "amount": "1000000000000",
+      "human": "1000000",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "1000000000000",
+          "output": "678663396067100876669",
+          "gas": "2534026",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "821473",
+          "executionGas": "2510942",
+          "target": "3046233292881407690193774",
+          "filled": "1000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-out-0",
+      "zeroForOne": false,
+      "exactIn": false,
+      "specifiedToken": "ETH",
+      "amount": "10000000000000000",
+      "human": "0.01",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "14675774",
+          "output": "10000000000000000",
+          "gas": "425223",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "404244",
+          "executionGas": "402451",
+          "target": "3034333371826558579996907",
+          "filled": "10000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-out-1",
+      "zeroForOne": false,
+      "exactIn": false,
+      "specifiedToken": "ETH",
+      "amount": "100000000000000000",
+      "human": "0.1",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "146794166",
+          "output": "100000000000000000",
+          "gas": "425251",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "408943",
+          "executionGas": "402467",
+          "target": "3034335364834373668474943",
+          "filled": "100000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-out-2",
+      "zeroForOne": false,
+      "exactIn": false,
+      "specifiedToken": "ETH",
+      "amount": "1000000000000000000",
+      "human": "1",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "1467987620",
+          "output": "1000000000000000000",
+          "gas": "425252",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "430594",
+          "executionGas": "402468",
+          "target": "3034355218269436673891332",
+          "filled": "1000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-out-3",
+      "zeroForOne": false,
+      "exactIn": false,
+      "specifiedToken": "ETH",
+      "amount": "5000000000000000000",
+      "human": "5",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "7340168545",
+          "output": "5000000000000000000",
+          "gas": "433943",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "441371",
+          "executionGas": "411159",
+          "target": "3034443119395121806361433",
+          "filled": "5000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-out-4",
+      "zeroForOne": false,
+      "exactIn": false,
+      "specifiedToken": "ETH",
+      "amount": "10000000000000000000",
+      "human": "10",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "14680876909",
+          "output": "10000000000000000000",
+          "gas": "433906",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "433126",
+          "executionGas": "411122",
+          "target": "3034553002964082082952052",
+          "filled": "10000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    },
+    {
+      "round": 1,
+      "id": "usdc-eth-exact-out-5",
+      "zeroForOne": false,
+      "exactIn": false,
+      "specifiedToken": "ETH",
+      "amount": "100000000000000000000",
+      "human": "100",
+      "results": {
+        "mynter": {
+          "status": "ok",
+          "input": "146894782791",
+          "output": "100000000000000000000",
+          "gas": "706913",
+          "gasScope": "fork execution + estimated intrinsic transaction gas (router/settlement included)",
+          "gasPrice": null,
+          "block": "26685271",
+          "quoteGas": "547142",
+          "executionGas": "684117",
+          "target": "3036406874709711303393022",
+          "filled": "100000000000000000000",
+          "quoteType": "onchain fork swap",
+          "warnings": [
+            "estimateTarget is not a hard price limit; the router can adjust it."
+          ],
+          "latencyMs": null
+        }
+      },
+      "comparisons": {
+        "1": {},
+        "10": {},
+        "0.2": {}
+      },
+      "observedEndBlock": "26720299"
+    }
+  ]
+}

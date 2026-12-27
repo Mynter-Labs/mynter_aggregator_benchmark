@@ -1,0 +1,10 @@
+.env
+node_modules/
+out/
+cache/
+results/*
+!results/historical-mynter-26685271.json
+!results/historical-mynter-26685271.md
+!results/analisis-live.json
+!results/analisis-live.md
+*.log

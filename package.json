@@ -1,0 +1,15 @@
+{
+  "name": "mynter-aggregators-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ethereum mainnet ETH/USDC benchmark for Mynter and swap aggregators",
+  "scripts": {
+    "benchmark": "node --env-file-if-exists=.env src/cli.js",
+    "check": "node --env-file-if-exists=.env src/cli.js check",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
